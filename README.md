@@ -71,3 +71,4 @@ Maki est gratuit, mais ce n'est pas un logiciel libre : son code n'est pas publi
 Les informations sur les livres viennent du [catalogue général de la BnF](https://catalogue.bnf.fr/). Source : Bibliothèque nationale de France.
 
 <p align="center"><sub>Fait par <a href="https://tobias-ferrand.fr">Tobias Ferrand</a>. <b>巻</b> se lit « maki » et désigne aussi le tome d'un manga.</sub></p>
+
