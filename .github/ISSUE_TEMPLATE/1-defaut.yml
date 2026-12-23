@@ -1,0 +1,26 @@
+name: Signaler un défaut
+description: Quelque chose ne marche pas comme prévu
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Ce ticket sera public. N'y mets ni mot de passe, ni code de secours, ni adresse e-mail.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que s'est-il passé ?
+      description: Dis ce que tu faisais, ce que tu attendais et ce que tu as vu. Une capture aide beaucoup.
+    validations:
+      required: true
+  - type: dropdown
+    id: ou
+    attributes:
+      label: Où ?
+      options: [Application Android, Maki sur le web]
+    validations:
+      required: true
+  - type: input
+    id: appareil
+    attributes:
+      label: Ton appareil et ta version de Maki
+      placeholder: Pixel 7, Android 16, Maki 1.1.0

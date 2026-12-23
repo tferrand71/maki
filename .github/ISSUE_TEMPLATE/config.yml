@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Le guide de Maki
+    url: https://github.com/tferrand71/maki/wiki
+    about: La réponse à ta question s'y trouve peut-être déjà.
+  - name: Une question sur ton compte ou tes données
+    url: https://maki.tobias-ferrand.fr/confidentialite
+    about: Écris-moi par e-mail plutôt qu'ici, les tickets sont publics.

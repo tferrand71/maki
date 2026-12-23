@@ -1,0 +1,11 @@
+name: Proposer une idée
+description: Ce qui rendrait Maki plus utile pour toi
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée
+      description: Raconte dans quelle situation elle te servirait.
+    validations:
+      required: true
