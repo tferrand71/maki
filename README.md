@@ -51,7 +51,10 @@ Tu es en librairie, un tome dans la main, et tu ne sais plus si tu l'as déjà. 
 > C'est une bêta : il peut rester des défauts. Pense à créer un compte ou à exporter ta collection, dans l'onglet **Profil**.
 
 Un souci pendant l'installation ? La réponse est dans le [guide](https://github.com/tferrand71/maki/wiki/Installer-Maki).
-Tu as un iPhone ou un ordinateur ? Utilise [Maki sur le web](https://maki.tobias-ferrand.fr/app).
+
+### Sans rien télécharger
+
+Tu as un iPhone, un ordinateur, ou pas envie d'installer une bêta ? Ouvre [Maki sur le web](https://maki.tobias-ferrand.fr/app), puis va dans **Profil** et **Installer Maki**. Elle prend sa place sur ton écran d'accueil et montre ton étagère même sans réseau.
 
 ## Tes données
 
