@@ -1,10 +1,8 @@
 # Versions de Maki
 
-## Bêta 1.1.1
+## Version 1.0.0
 
-- La connexion au compte et la synchronisation remarchent : Maki a changé d'adresse, c'est maintenant <https://makiapp.fr>.
-
-## Bêta 1.1.0
+La première version officielle. Elle reprend tout ce que les bêtas 1.1.0 et 1.1.1 ont apporté, et s'installe par-dessus.
 
 **Nouveau**
 
@@ -21,6 +19,6 @@
 - Les séries et les tomes viennent maintenant du catalogue de la Bibliothèque nationale de France.
 - L'application pèse environ 40 Mo, contre 180 Mo avant.
 
-## Bêta 0.0.1
+**Corrigé**
 
-- Première version d'essai, non publique.
+- La connexion au compte et la synchronisation remarchent : Maki a changé d'adresse, c'est maintenant <https://makiapp.fr>.

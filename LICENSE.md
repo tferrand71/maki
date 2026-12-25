@@ -9,7 +9,7 @@ Tobias Ferrand est le seul propriétaire de Maki. Ce n'est pas un logiciel libre
 ## Ce que tu peux faire
 
 - Installer et utiliser Maki gratuitement, pour ton usage personnel, sur tous tes appareils.
-- Partager le lien vers ce dépôt ou vers <https://maki.tobias-ferrand.fr>.
+- Partager le lien vers ce dépôt ou vers <https://makiapp.fr>.
 - Montrer Maki dans un article, une vidéo ou un message, captures d'écran comprises, en citant son nom.
 
 ## Ce qui demande mon accord écrit
@@ -22,7 +22,7 @@ Décompiler Maki n'est pas permis non plus, sauf dans les cas où la loi l'autor
 
 ## Garantie
 
-Maki est une version bêta, fournie gratuitement et telle quelle, sans garantie de fonctionnement. Pense à sauvegarder ta collection. Dans les limites permises par la loi, l'auteur ne répond pas des dommages liés à son utilisation. Rien ici ne retire les droits que la loi te donne.
+Maki est fourni gratuitement et telle quelle, sans garantie de fonctionnement. Pense à sauvegarder ta collection. Dans les limites permises par la loi, l'auteur ne répond pas des dommages liés à son utilisation. Rien ici ne retire les droits que la loi te donne.
 
 ## Ce qui appartient à d'autres
 
