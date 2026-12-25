@@ -1,5 +1,9 @@
 # Versions de Maki
 
+## Bêta 1.1.1
+
+- La connexion au compte et la synchronisation remarchent : Maki a changé d'adresse, c'est maintenant <https://makiapp.fr>.
+
 ## Bêta 1.1.0
 
 **Nouveau**

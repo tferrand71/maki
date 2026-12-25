@@ -23,4 +23,4 @@ body:
     id: appareil
     attributes:
       label: Ton appareil et ta version de Maki
-      placeholder: Pixel 7, Android 16, Maki 1.1.0
+      placeholder: Pixel 7, Android 16, Maki 1.1.1
