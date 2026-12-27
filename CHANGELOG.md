@@ -1,5 +1,16 @@
 # Versions de Maki
 
+## Version 1.3.0
+
+Elle s'installe par-dessus la 1.2.0 et garde ta collection.
+
+**Nouveau**
+
+- Des amis, à ajouter avec un code ou un lien. Vous voyez chacun les séries et les tomes de l'autre, sans pouvoir y toucher.
+- La fiche d'une série indique quels amis ont les tomes qui te manquent.
+- Les prêts : un appui long sur un tome permet de noter à qui tu le prêtes, puis de le marquer comme rendu.
+- Un badge, un avatar, un logo et deux thèmes pour les pionniers, les comptes créés jusqu'au 2 février 2027 inclus.
+
 ## Version 1.2.0
 
 Elle s'installe par-dessus la 1.0.0 et garde ta collection.
